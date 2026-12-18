@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(215, 120, 169);
+
+font-family:;
+    color: white;
+    text-align: center;
+}
+img {
+    border-radius: 15px;
+    border: 5px solid black;
+}
+.about{
+    color:black;
+}
